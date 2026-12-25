@@ -8,3 +8,4 @@ Tiny stateless magic-link app used to verify the fork-PR branch-host collision
 - `GET /api/app?op=magic-verify&token=…` — verifies token, sets `sid`, echoes `received_token`.
 - `GET /api/app?op=account` — account from `sid`.
 - `POST /api/app?op=account-email {"email":"…"}` — stateless email change (new `sid`).
+prod main baseline 2026-12-25T11:58:22Z
